@@ -103,6 +103,7 @@ allprojects {
 // Added by JustHari01 to include the upstream Apache attribution notice in the distributed root JAR.
 tasks.named("jar") {
     from("$rootDir/NOTICE")
+    from("/third-party/TABLER-LICENSE.txt")
 }
 
 subprojects {

@@ -44,4 +44,6 @@ The base library JUnit suites passed in both simulated Fabric environments. The 
 
 Use Java 21 and run `gradlew.bat remapJar`. The release artifact is written to `build/libs/`.
 
+The project icon uses Tabler Icons settings-2 by Paweł Kuna (MIT). The original SVG and license are in `third-party/`. Source https://github.com/tabler/tabler-icons/blob/ab7315d660c76f97d4b9ae9b2ff2aacba1d61730/icons/outline/settings-2.svg
+
 This compatibility build and its release description were prepared with AI assistance.
