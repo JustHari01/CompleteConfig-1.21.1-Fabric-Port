@@ -36,6 +36,10 @@ The mod ID remains `completeconfig` to preserve compatibility with existing depe
 
 Report bugs in the 1.21.1 compatibility build to the port repository. Report issues with upstream versions to the original project.
 
+## Automated verification
+
+The base library JUnit suites passed in both simulated Fabric environments. The client suite ran 25 tests. The server suite ran 23 tests with 2 skipped. These tests do not launch Minecraft or verify integration with a dependent mod.
+
 ## Build
 
 Use Java 21 and run `gradlew.bat remapJar`. The release artifact is written to `build/libs/`.
