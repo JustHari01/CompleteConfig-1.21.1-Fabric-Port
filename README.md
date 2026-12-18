@@ -38,7 +38,7 @@ Report bugs in the 1.21.1 compatibility build to the port repository. Report iss
 
 ## Automated verification
 
-The base library JUnit suites passed in both simulated Fabric environments. The client suite ran 25 tests. The server suite ran 23 tests with 2 skipped. These tests do not launch Minecraft or verify integration with a dependent mod.
+The base library JUnit suites passed in both simulated Fabric environments. The client suite ran 25 tests. The server suite reported 25 tests, with 23 passed and 2 skipped. These tests do not launch Minecraft or verify integration with a dependent mod.
 
 ## Build
 
