@@ -38,7 +38,7 @@ Report bugs in the 1.21.1 compatibility build to the port repository. Report iss
 
 ## Automated verification
 
-The base library JUnit suites passed in both simulated Fabric environments. The client suite ran 25 tests. The server suite reported 25 tests, with 23 passed and 2 skipped. An isolated Minecraft 1.21.1 Fabric development server also loaded the included test mod and CompleteConfig modules, reached the Done state, and stopped with a clean world save. This used development outputs. The distributed JAR, a client session and third-party dependent-mod integration still require separate testing.
+The base library JUnit suites passed in simulated Fabric environments: 25 client tests passed; the server suite passed 23 tests and skipped 2. The distributed release JAR `2.5.4+1.21.1.unofficial.2` was separately loaded on an isolated Minecraft 1.21.1 Fabric dedicated server, reached `Done`, and saved all dimensions on shutdown. An actual client session and integration with third-party dependent mods remain unverified.
 
 ## Build
 
